@@ -1,0 +1,7 @@
+export const dynamic = "force-static";
+
+export function GET() {
+  return new Response("# Free Darija audio pack: 22 phrases in Salma's voice · darijaguide.\n\n22 everyday Moroccan Darija phrases, two from every section of the darijaguide app, recorded by Salma. Normal and slow speed. Free.\n\nThis is a generated ditto.site clone. It preserves captured page content, metadata, route structure, and static assets where available.\n\n## Routes\n\n- [Free Darija audio pack: 22 phrases in Salma's voice · darijaguide.](https://www.darijaguide.com/free-audio) - 22 everyday Moroccan Darija phrases, two from every section of the darijaguide app, recorded by Salma. Normal and slow speed. Free.\n\n## Captured Content\n\n### Free Darija audio pack: 22 phrases in Salma's voice · darijaguide.\ndarijaguide . Lessons The app Prices Letters Free intro Free audio pack 22 Darija phrases, in my voice. Two from every section of my app: greetings, taxis, food, the souk and more. Normal speed and slow, so you really hear it. Your email Unlock all 22 phrases Free. I’ll also send you a few short Darija tips by email. Unsubscribe any time. ▶ Kidayr labas? How are you? ▶ Bch7al hadchi? How much is this? ▶ Bnin bzzaf It was delicious Tap a bubble to hear my voice Kidayr labas? How are you? 3afak Please Wach b3id? Is it far? W9ef hna 3afak Stop here, please Bnin bzzaf It was delicious L7ssab 3afak The bill, please 3ndi réservation I have a reservation Wach kayn l wifi? Is there Wi-Fi? Bch7al had\n", {
+    headers: { "content-type": "text/plain; charset=utf-8" },
+  });
+}
